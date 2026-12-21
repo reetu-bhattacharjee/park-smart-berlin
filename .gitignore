@@ -1,0 +1,8 @@
+# Data downloaded or built by the notebook: not stored in the repository
+Data/
+
+# Python and Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/

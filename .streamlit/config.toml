@@ -1,0 +1,10 @@
+# Park Smart: Streamlit settings
+[browser]
+gatherUsageStats = false     # the app sends no usage statistics to Streamlit
+
+[client]
+toolbarMode = "viewer"       # viewers see no developer menu
+
+[theme]
+base = "light"               # always the light look
+primaryColor = "#1c5cab"     # blue for the selected buttons and links
